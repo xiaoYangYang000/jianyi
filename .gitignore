@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# 敏感配置与本地工程数据（含大体积视频与 API Key）
+.env
+data/
+test_workspace/
+*.demo_bak
+
+# 前端依赖与构建产物
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# 大体积多媒体与二进制导出文件（建议单独网盘/U盘备份）
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+submission/*.pdf
+
+# 系统与日志临时文件
+*.log
+.DS_Store
+Thumbs.db
