@@ -10,7 +10,7 @@
 - `backend/`：统一 FastAPI REST 服务（21 个核心接口，启动后自动生成 `/docs` Swagger 文档）。
 - `frontend/`：React + TypeScript + Vite 完整 7 页面工作台。
 - `docs/`：`PRD_简忆JianYi_v1.0.md` 与 `API_SPEC_与项目目录规划_v1.0.md`。
-- `submission/`：华南区域赛初赛项目计划书与演示视频脚本。
+- `submission/`：项目计划书与演示视频脚本。
 - `tests/`：核心引擎与 FastAPI 全生命周期自动化测试。
 
 ---
